@@ -38,6 +38,8 @@ import inifiled;
 
 import dsymbol.modulecache;
 
+private alias StaticAnalysisConfig = dscanner.analysis.config.StaticAnalysisConfig;
+
 int run(string[] args)
 {
 	bool autofix;
