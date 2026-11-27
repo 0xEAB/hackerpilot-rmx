@@ -1,7 +1,11 @@
-# h4ck3rp1l0t-rmx
+# hackerpilot-rmx
 
-A collection of compatible D tooling.
+A monorepo collection of D tooling.
 
 - <https://github.com/dlang-community/libdparse>
+- <https://github.com/dlang-community/DCD>
+- <https://github.com/dlang-community/dfmt>
+- <https://github.com/dlang-community/D-Scanner>
 
-Copyright © Brian Schott (Hackerpilot) 2012
+Copyright © Brian Schott (Hackerpilot) 2012  
+@Hackerpilot
