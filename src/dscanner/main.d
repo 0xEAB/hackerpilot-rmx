@@ -38,12 +38,7 @@ import inifiled;
 
 import dsymbol.modulecache;
 
-version (unittest)
-	void main()
-{
-}
-else
-	int main(string[] args)
+int run(string[] args)
 {
 	bool autofix;
 	bool sloc;
