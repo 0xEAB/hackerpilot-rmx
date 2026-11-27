@@ -1,6 +1,6 @@
 # hackerpilot-rmx
 
-A monorepo collection of D tooling.
+A monorepo collection of tooling for the D Programming Language.
 
 - <https://github.com/dlang-community/libdparse>
 - <https://github.com/dlang-community/DCD>

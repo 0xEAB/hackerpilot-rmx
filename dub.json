@@ -1,0 +1,21 @@
+{
+	"name": "hackerpilot-rmx",
+	"description": "A monorepo collection of tooling for the D Programming Language.",
+
+	"copyright": "Copyright © Brian Schott (Hackerpilot) 2012",
+	"license": "GPL-3.0-or-later",
+
+	"importPaths": ["src"],
+	"sourcePaths": ["src"],
+	"stringImportPaths": ["src"],
+
+	"targetPath": "bin",
+	"targetType": "library",
+
+	"dependencies": {
+		"emsi_containers": "~>0.9.0",
+		"inifiled": "~>1.3.1",
+		"libddoc": "~>0.8.0",
+		"msgpack-d": "~>1.0"
+	}
+}
