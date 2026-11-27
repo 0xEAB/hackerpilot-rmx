@@ -7,5 +7,4 @@ A monorepo collection of tooling for the D Programming Language.
 - <https://github.com/dlang-community/dfmt>
 - <https://github.com/dlang-community/D-Scanner>
 
-Copyright © Brian Schott (Hackerpilot) 2012  
-@Hackerpilot
+Copyright © Brian Schott ([@Hackerpilot](<https://github.com/Hackerpilot>)) 2012  
