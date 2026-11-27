@@ -46,7 +46,7 @@ else
     import std.path : buildPath, dirName, expandTilde;
     import std.stdio : File, stderr, stdin, stdout, writeln;
 
-    int main(string[] args)
+    int run(string[] args)
     {
         bool inplace = false;
         Config optConfig;

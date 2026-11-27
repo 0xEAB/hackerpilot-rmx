@@ -47,7 +47,7 @@ import dsymbol.modulecache;
 import dcd.server.autocomplete;
 import dcd.server.server;
 
-int main(string[] args)
+int run(string[] args)
 {
 	version (D_ProfileGC)
 	{

@@ -34,7 +34,7 @@ import dcd.common.messages;
 import dcd.common.dcd_version;
 import dcd.common.socket;
 
-int main(string[] args)
+int run(string[] args)
 {
 	try
 	{
