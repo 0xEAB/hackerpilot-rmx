@@ -12,10 +12,11 @@
 	"targetPath": "bin",
 	"targetType": "library",
 
+	"versions": ["LIBDDOC_CONFIG_LIB"],
+
 	"dependencies": {
 		"emsi_containers": "~>0.9.0",
 		"inifiled": "~>1.3.1",
-		"libddoc": "~>0.8.0",
 		"msgpack-d": "~>1.0"
 	}
 }
