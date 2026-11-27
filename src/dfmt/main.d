@@ -17,17 +17,7 @@ static immutable VERSION = () {
         enum DEBUG_SUFFIX = "";
     }
 
-    version (built_with_dub)
-    {
-        enum DFMT_VERSION = import("dubhash.txt").strip;
-    }
-    else
-    {
-        /**
-         * Current build's Git commit hash
-         */
-        enum DFMT_VERSION = import("githash.txt").strip;
-    }
+    enum DFMT_VERSION = import("dfmt/version.txt").strip;
 
     return DFMT_VERSION ~ DEBUG_SUFFIX;
 } ();

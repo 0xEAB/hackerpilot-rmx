@@ -23,15 +23,4 @@ import std.string : strip;
 /**
  * Human-readable version number
  */
-
-version (built_with_dub)
-{
-	enum DCD_VERSION = import("dubhash.txt").strip;
-}
-else
-{
-	/**
-	 * Current build's Git commit hash
-	 */
-	enum DCD_VERSION = import("githash.txt").strip;
-}
+enum DCD_VERSION = import("dcd/version.txt").strip;
